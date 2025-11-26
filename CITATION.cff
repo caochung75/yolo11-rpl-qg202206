@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code for your research, please cite this repository."
+title: "YOLO11s + Residual Pattern Learning on QG202206 Custom Dataset"
+authors:
+  - family-names: "Cao"
+    given-names: "Van Chung"
+date-released: 2025-11-27
+version: "1.0.0"
+type: software
+abstract: >
+  This repository contains the implementation of YOLO11s with Residual Pattern Learning (RPL)
+  and the YOLO11s baseline on a custom Pascal VOC-style dataset (QG202206).
+  It includes training and evaluation scripts for reproducing mAP/precision/recall results.
+keywords:
+  - YOLO11
+  - residual pattern learning
+  - object detection
+  - custom dataset
+  - Pascal VOC
